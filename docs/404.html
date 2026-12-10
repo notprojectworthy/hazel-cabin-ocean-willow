@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For Claire, with love</title>
+  <meta name="description" content="A little corner of the internet, made just for Claire, from Kevin." />
+  <meta name="theme-color" content="#FFF8F2" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <a class="skip" href="#story">Skip to our story</a>
+  <div class="petals" aria-hidden="true"><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span></div>
+  <header class="site-header">
+    <a class="brand" href="#top">For Claire</a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#story">Our story</a>
+      <a href="#letter">Letter</a>
+      <a href="#appreciate">You</a>
+      <a href="#date">The date</a>
+      <a href="#flowers">Flowers</a>
+      <a href="#playlist">Playlist</a>
+      <a href="#surprise">Last thing</a>
+    </nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav id="site-menu" class="menu-panel" aria-label="On this page" hidden>
+      <a href="#story">Our story</a>
+      <a href="#letter">Letter</a>
+      <a href="#appreciate">You</a>
+      <a href="#date">The date</a>
+      <a href="#flowers">Flowers</a>
+      <a href="#playlist">Playlist</a>
+      <a href="#surprise">Last thing</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">A small gift</p>
+        <h1 id="hero-title">For Claire,<br /><em>with love.</em></h1>
+        <p class="lede">A little corner of the internet, made just for you.</p>
+        <p class="byline">From Kevin</p>
+        <a class="btn" href="#story">Open this little surprise</a>
+      </div>
+      <figure class="hero-frame">
+        <img src="images/hero-rose.jpg" width="1100" height="1467" alt="A handmade blush paper rose on cream linen" />
+      </figure>
+    </section>
+
+    <section class="section" id="story" aria-labelledby="story-title">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="kicker">01 · Us</p>
+          <h2 id="story-title">Our little story</h2>
+        </div>
+        <p class="story-intro">So far, most of this has happened through a screen. That still counts.</p>
+        <ol class="timeline">
+          <li class="milestone"><p class="when">2 December 2026</p><h3>The Beginning</h3><p>The day we officially became us.</p></li>
+          <li class="milestone"><p class="when">Our conversations</p><h3>Getting closer</h3><p>Even through screens, we found ways to make each other part of our days.</p></li>
+          <li class="milestone"><p class="when">16 December 2026</p><h3>Our First Date</h3><p>Our first movie date. Finally getting to make a memory together outside our screens.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="letter" aria-labelledby="letter-title">
+      <div class="section-inner letter-block">
+        <div class="section-head">
+          <p class="kicker">02 · For you</p>
+          <h2 id="letter-title">A letter</h2>
+        </div>
+        <p class="narrow">There are a few things I want you to have in writing.</p>
+        <div class="stationery" id="stationery">
+          <button type="button" class="envelope-btn" aria-expanded="false" aria-controls="kevin-letter" id="open-letter">
+            <span class="env" aria-hidden="true"><span class="env-flap"></span><span class="env-seal">K</span></span>
+            <span class="envelope-cta">Open the letter</span>
+          </button>
+          <article id="kevin-letter" class="letter-reveal" hidden>
+            <p>Dear Claire,</p>
+            <p>I wanted to make something for you because there are some things I don't always express properly.</p>
+            <p>First, I'm sorry about the flowers.</p>
+            <p>You took the time to make those paper flowers by hand, and I should have appreciated them. I understand why you were upset, and I genuinely regret making you feel like your effort didn't matter.</p>
+            <p>It did matter. The fact that you made something for me yourself makes it even more special.</p>
+            <p>I don't want you to feel that the little things you do go unnoticed or unappreciated. I appreciate the thought behind them, and I should have shown that from the beginning.</p>
+            <p>I'm still learning how to do things better, but I never want you to feel that your effort is wasted.</p>
+            <p>Thank you for making something so thoughtful for me.</p>
+            <p class="signature">With love,<br />Kevin ♡</p>
+            <button type="button" class="fold" id="fold-letter">Fold it away</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="appreciate" aria-labelledby="appreciate-title">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="kicker">03 · You</p>
+          <h2 id="appreciate-title">Things I appreciate about you</h2>
+        </div>
+        <p class="story-intro">Open a card.</p>
+        <div class="cards">
+            <button type="button" class="note-card" aria-pressed="false">
+              <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 4.6-7 9-7 9z"/></svg></span>
+              <h3>Your thoughtfulness</h3>
+              <p class="hint">A short note</p>
+              <p class="note" hidden>You think about the little things. That stays with me.</p>
+            </button>
+            <button type="button" class="note-card" aria-pressed="false">
+              <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3h12M6 21h12M8 3c0 4 4 5 4 9s-4 5-4 9M16 3c0 4-4 5-4 9s4 5 4 9"/></svg></span>
+              <h3>The effort you put into little things</h3>
+              <p class="hint">A short note</p>
+              <p class="note" hidden>You give time to things that could have been easy. I see that.</p>
+            </button>
+            <button type="button" class="note-card" aria-pressed="false">
+              <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 6h14v9H8l-3 3V6z"/></svg></span>
+              <h3>The way you make ordinary conversations special</h3>
+              <p class="hint">A short note</p>
+              <p class="note" hidden>Even a normal chat feels like something I want to come back to.</p>
+            </button>
+            <button type="button" class="note-card" aria-pressed="false">
+              <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4h9a3 3 0 0 1 3 3v13H9a3 3 0 0 0-3 3V4z"/><path d="M6 4a3 3 0 0 1 3 3h9"/></svg></span>
+              <h3>The memories we're beginning to create</h3>
+              <p class="hint">A short note</p>
+              <p class="note" hidden>We're only at the start, and I already want to keep these days.</p>
+            </button>
+            <button type="button" class="note-card" aria-pressed="false">
+              <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.5-7 10-7 10z"/></svg></span>
+              <h3>Something made with your own hands</h3>
+              <p class="hint">A short note</p>
+              <p class="note" hidden>You made paper flowers for me. That means more than something bought.</p>
+            </button>
+            <button type="button" class="note-card" aria-pressed="false">
+              <span class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8h16v10H4z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg></span>
+              <h3>Our first date</h3>
+              <p class="hint">A short note</p>
+              <p class="note" hidden>A movie, together, not through a screen. I'm really looking forward to it.</p>
+            </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="date" aria-labelledby="date-title">
+      <div class="section-inner date-layout">
+        <div class="date-copy">
+          <p class="kicker">04 · 16 December 2026</p>
+          <h2 id="date-title">December 16. Our first little adventure.</h2>
+          <p class="lede">After all our conversations through screens, we finally get to make a memory together.</p>
+          <p class="lede">We're going to watch a movie.</p>
+          <p class="lede">And Claire... I have a few things planned for you too. I'm keeping those a surprise for now.</p>
+          <div class="date-lockup" aria-hidden="true"><strong>16</strong><span>December<br />2026</span></div>
+          <div class="count" id="count" role="group" aria-label="Counting down to 16 December 2026">
+            <div><b id="cd-days">—</b><small>days</small></div>
+            <div><b id="cd-hours">—</b><small>hours</small></div>
+            <div><b id="cd-mins">—</b><small>mins</small></div>
+            <div><b id="cd-secs">—</b><small>secs</small></div>
+          </div>
+          <p class="arrived" id="arrived" hidden></p>
+        </div>
+        <figure class="date-figure">
+          <img src="images/cinema.jpg" width="1400" height="933" alt="Two cinema seats with a paper flower left on the armrest" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section flowers" id="flowers" aria-labelledby="flowers-title">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="kicker">05 · From you</p>
+          <h2 id="flowers-title">Flowers that mean a little more.</h2>
+        </div>
+        <p class="story-intro narrow">The thought, the time, and the effort matter to me.</p>
+        <img class="garden-photo" src="images/paper-garden.jpg" width="1600" height="900" alt="A small arrangement of handmade paper flowers on linen" />
+        <div class="flower-row">
+          <button type="button" class="flower-btn" aria-pressed="false" aria-label="Blush paper flower"><img src="images/flower-blush.jpg" width="700" height="700" alt="" /></button>
+          <button type="button" class="flower-btn" aria-pressed="false" aria-label="Dusty rose paper flower"><img src="images/flower-rose.jpg" width="700" height="700" alt="" /></button>
+          <button type="button" class="flower-btn" aria-pressed="false" aria-label="Cream paper flower"><img src="images/flower-cream.jpg" width="700" height="700" alt="" /></button>
+        </div>
+        <p class="flower-note" id="flower-note" aria-live="polite">Touch a flower.</p>
+      </div>
+    </section>
+
+    <section class="section" id="playlist" aria-labelledby="playlist-title">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="kicker">06 · Listen</p>
+          <h2 id="playlist-title">A little soundtrack for us.</h2>
+        </div>
+        <p class="story-intro narrow">Hopeless Romantic Love Mix. Press play and it starts here, through Spotify. Pick any song below.</p>
+        <div class="player-card">
+          <div class="now">
+            <div class="disc" aria-hidden="true"><img src="images/album-cover.jpg" width="900" height="900" alt="" /></div>
+            <div>
+              <p class="kicker">Now</p>
+              <h3>Hopeless Romantic Love Mix</h3>
+              <p class="artist">A playlist for Claire</p>
+              <a class="spotify-link" href="https://open.spotify.com/playlist/37i9dQZF1EIeSQj5uvW1La" target="_blank" rel="noreferrer">Open the playlist in Spotify</a>
+            </div>
+          </div>
+          <iframe title="Hopeless Romantic Love Mix on Spotify" src="https://open.spotify.com/embed/playlist/37i9dQZF1EIeSQj5uvW1La?utm_source=generator" width="100%" height="380" style="border:0;border-radius:12px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          <ol class="track-list" aria-label="Songs in the playlist">
+              <li>
+                <div class="track is-current">
+                  <a href="https://open.spotify.com/track/6lanRgr6wXibZr8KgzXxBl" target="_blank" rel="noreferrer">
+                    <b>a thousand years</b>
+                    <small>Christina Perri</small>
+                  </a>
+                  <span class="dur">4:45</span>
+                  <a class="track-out" href="https://open.spotify.com/track/6lanRgr6wXibZr8KgzXxBl" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/1Q7EgiMOuwDcB0PJC6AzON" target="_blank" rel="noreferrer">
+                    <b>Best Part (feat. H.E.R.)</b>
+                    <small>Daniel Caesar,  H.E.R.</small>
+                  </a>
+                  <span class="dur">3:30</span>
+                  <a class="track-out" href="https://open.spotify.com/track/1Q7EgiMOuwDcB0PJC6AzON" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/2psRActEWsTlYYd7EDoyVR" target="_blank" rel="noreferrer">
+                    <b>Those Eyes</b>
+                    <small>New West</small>
+                  </a>
+                  <span class="dur">3:41</span>
+                  <a class="track-out" href="https://open.spotify.com/track/2psRActEWsTlYYd7EDoyVR" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/18E1LAdiOj79wZqSOYMHE7" target="_blank" rel="noreferrer">
+                    <b>Until I Found You (with Em Beihold) - Em Beihold Version</b>
+                    <small>Stephen Sanchez,  Em Beihold</small>
+                  </a>
+                  <span class="dur">2:56</span>
+                  <a class="track-out" href="https://open.spotify.com/track/18E1LAdiOj79wZqSOYMHE7" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/5zcfnScTSFGCHGY1yeXWke" target="_blank" rel="noreferrer">
+                    <b>Ishq Sufiyana (Male)</b>
+                    <small>Vishal-Shekhar,  Kamal Khan</small>
+                  </a>
+                  <span class="dur">5:25</span>
+                  <a class="track-out" href="https://open.spotify.com/track/5zcfnScTSFGCHGY1yeXWke" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/1dj1bE6SpLu8jLotrzWsJF" target="_blank" rel="noreferrer">
+                    <b>Still</b>
+                    <small>KAROL G,  Bruno Mars</small>
+                  </a>
+                  <span class="dur">3:41</span>
+                  <a class="track-out" href="https://open.spotify.com/track/1dj1bE6SpLu8jLotrzWsJF" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/6G8vN5EUtcDxOXOXadF6kp" target="_blank" rel="noreferrer">
+                    <b>Tum Ho Toh (From \</b>
+                    <small>Vishal Mishra,  Hansika Pareek,  Raj Shekhar</small>
+                  </a>
+                  <span class="dur">5:18</span>
+                  <a class="track-out" href="https://open.spotify.com/track/6G8vN5EUtcDxOXOXadF6kp" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/3oNQ6NkihVzQkV5qhk2Pbe" target="_blank" rel="noreferrer">
+                    <b>Something About You</b>
+                    <small>Eyedress,  Dent May</small>
+                  </a>
+                  <span class="dur">2:33</span>
+                  <a class="track-out" href="https://open.spotify.com/track/3oNQ6NkihVzQkV5qhk2Pbe" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/3gixnmepHSsyAuho34rprN" target="_blank" rel="noreferrer">
+                    <b>Khat</b>
+                    <small>Navjot Ahuja</small>
+                  </a>
+                  <span class="dur">4:56</span>
+                  <a class="track-out" href="https://open.spotify.com/track/3gixnmepHSsyAuho34rprN" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n" target="_blank" rel="noreferrer">
+                    <b>I Wanna Be Yours</b>
+                    <small>Arctic Monkeys</small>
+                  </a>
+                  <span class="dur">3:04</span>
+                  <a class="track-out" href="https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/27aIkG6qb03S40uNAorXkM" target="_blank" rel="noreferrer">
+                    <b>Desde Que Te Tengo</b>
+                    <small>Carín León</small>
+                  </a>
+                  <span class="dur">3:47</span>
+                  <a class="track-out" href="https://open.spotify.com/track/27aIkG6qb03S40uNAorXkM" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/6p358EIjLEoDZI5vu99k6N" target="_blank" rel="noreferrer">
+                    <b>Tera Naam Doon (From \</b>
+                    <small>Sachin-Jigar,  Atif Aslam,  Shalmali Kholgade,  Priya Saraiya</small>
+                  </a>
+                  <span class="dur">4:44</span>
+                  <a class="track-out" href="https://open.spotify.com/track/6p358EIjLEoDZI5vu99k6N" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/24yhU1uQVX0u5Rvc0gProL" target="_blank" rel="noreferrer">
+                    <b>De Love</b>
+                    <small>1Kilo</small>
+                  </a>
+                  <span class="dur">3:07</span>
+                  <a class="track-out" href="https://open.spotify.com/track/24yhU1uQVX0u5Rvc0gProL" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/0vB4Vd6PtkJSEnWsmqATnZ" target="_blank" rel="noreferrer">
+                    <b>Nothing's Gonna Change My Love for You</b>
+                    <small>George Benson</small>
+                  </a>
+                  <span class="dur">4:03</span>
+                  <a class="track-out" href="https://open.spotify.com/track/0vB4Vd6PtkJSEnWsmqATnZ" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/5JCDVLwteSXuwVqjCa7SwH" target="_blank" rel="noreferrer">
+                    <b>O Rangrez</b>
+                    <small>Shankar-Ehsaan-Loy,  Shreya Ghoshal,  Javed Bashir,  Yusuf Mohammed,  Vajid Ali</small>
+                  </a>
+                  <span class="dur">6:25</span>
+                  <a class="track-out" href="https://open.spotify.com/track/5JCDVLwteSXuwVqjCa7SwH" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/6zfKeRGBzsk6EnJnpoDd6I" target="_blank" rel="noreferrer">
+                    <b>Fakira</b>
+                    <small>Vishal-Shekhar,  Sanam Puri,  Neeti Mohan</small>
+                  </a>
+                  <span class="dur">4:48</span>
+                  <a class="track-out" href="https://open.spotify.com/track/6zfKeRGBzsk6EnJnpoDd6I" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/7aE1lfskJLMHQnzCCP1zsV" target="_blank" rel="noreferrer">
+                    <b>Humsafar (From \</b>
+                    <small>Akhil Sachdeva,  Mansheel Gujral</small>
+                  </a>
+                  <span class="dur">4:28</span>
+                  <a class="track-out" href="https://open.spotify.com/track/7aE1lfskJLMHQnzCCP1zsV" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/7LsDlVM8bResEZ0aR2P5IN" target="_blank" rel="noreferrer">
+                    <b>Churai Janda Eh</b>
+                    <small>Jassie Gill</small>
+                  </a>
+                  <span class="dur">4:15</span>
+                  <a class="track-out" href="https://open.spotify.com/track/7LsDlVM8bResEZ0aR2P5IN" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/3iBgrkexCzVuPy4O9vx7Mf" target="_blank" rel="noreferrer">
+                    <b>Glue Song</b>
+                    <small>beabadoobee</small>
+                  </a>
+                  <span class="dur">2:15</span>
+                  <a class="track-out" href="https://open.spotify.com/track/3iBgrkexCzVuPy4O9vx7Mf" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/2RkZ5LkEzeHGRsmDqKwmaJ" target="_blank" rel="noreferrer">
+                    <b>Ordinary</b>
+                    <small>Alex Warren</small>
+                  </a>
+                  <span class="dur">3:07</span>
+                  <a class="track-out" href="https://open.spotify.com/track/2RkZ5LkEzeHGRsmDqKwmaJ" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/0febwTwLDSZzrt46i1RBF5" target="_blank" rel="noreferrer">
+                    <b>Ishqa Ve</b>
+                    <small>Zeeshan Ali,  Yuvraj Tung,  Sandeep Aulakh,  Honey Dhillon</small>
+                  </a>
+                  <span class="dur">3:27</span>
+                  <a class="track-out" href="https://open.spotify.com/track/0febwTwLDSZzrt46i1RBF5" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/0bK3jxkbq5cDKWr68KtO8G" target="_blank" rel="noreferrer">
+                    <b>Una y Otra Vez</b>
+                    <small>Manuel Medrano</small>
+                  </a>
+                  <span class="dur">3:11</span>
+                  <a class="track-out" href="https://open.spotify.com/track/0bK3jxkbq5cDKWr68KtO8G" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/1Nmcs8zk7LfcvHRgLtTM5J" target="_blank" rel="noreferrer">
+                    <b>Amor de Fim de Noite</b>
+                    <small>Orochi,  Papatinho</small>
+                  </a>
+                  <span class="dur">3:41</span>
+                  <a class="track-out" href="https://open.spotify.com/track/1Nmcs8zk7LfcvHRgLtTM5J" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/1sVQuuvFDKu6vklPVeiUXT" target="_blank" rel="noreferrer">
+                    <b>Dunia Yang Nanti</b>
+                    <small>Raim Laode</small>
+                  </a>
+                  <span class="dur">3:22</span>
+                  <a class="track-out" href="https://open.spotify.com/track/1sVQuuvFDKu6vklPVeiUXT" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/6dBUzqjtbnIa1TwYbyw5CM" target="_blank" rel="noreferrer">
+                    <b>Lovers Rock</b>
+                    <small>TV Girl</small>
+                  </a>
+                  <span class="dur">3:34</span>
+                  <a class="track-out" href="https://open.spotify.com/track/6dBUzqjtbnIa1TwYbyw5CM" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD" target="_blank" rel="noreferrer">
+                    <b>Risk It All</b>
+                    <small>Bruno Mars</small>
+                  </a>
+                  <span class="dur">3:24</span>
+                  <a class="track-out" href="https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/3zm4wlfbYW9p4mzK8rMIB8" target="_blank" rel="noreferrer">
+                    <b>Tera Rastaa Chhodoon Na</b>
+                    <small>Vishal-Shekhar,  Amitabh Bhattacharya,  Anusha Mani</small>
+                  </a>
+                  <span class="dur">4:13</span>
+                  <a class="track-out" href="https://open.spotify.com/track/3zm4wlfbYW9p4mzK8rMIB8" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/5LkELYe47Ziiqw6WsFlhuW" target="_blank" rel="noreferrer">
+                    <b>Forever and Ever and Always</b>
+                    <small>Ryan Mack</small>
+                  </a>
+                  <span class="dur">2:20</span>
+                  <a class="track-out" href="https://open.spotify.com/track/5LkELYe47Ziiqw6WsFlhuW" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/05REArTDZQd59A9Y4XC0Aq" target="_blank" rel="noreferrer">
+                    <b>Maine Khud Ko</b>
+                    <small>Mustafa Zahid</small>
+                  </a>
+                  <span class="dur">5:29</span>
+                  <a class="track-out" href="https://open.spotify.com/track/05REArTDZQd59A9Y4XC0Aq" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/2qhASBzpbFhPRtrnZ5lLnz" target="_blank" rel="noreferrer">
+                    <b>Unchained Melody</b>
+                    <small>The Righteous Brothers</small>
+                  </a>
+                  <span class="dur">3:38</span>
+                  <a class="track-out" href="https://open.spotify.com/track/2qhASBzpbFhPRtrnZ5lLnz" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/1tPPINau3vBP8Q89JTn0ER" target="_blank" rel="noreferrer">
+                    <b>Saudebazi (Encore)</b>
+                    <small>Pritam,  Javed Ali</small>
+                  </a>
+                  <span class="dur">5:55</span>
+                  <a class="track-out" href="https://open.spotify.com/track/1tPPINau3vBP8Q89JTn0ER" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/4oHQ8n9OKQ3599e8noCrDX" target="_blank" rel="noreferrer">
+                    <b>I Think They Call This Love</b>
+                    <small>Elliot James Reay</small>
+                  </a>
+                  <span class="dur">3:14</span>
+                  <a class="track-out" href="https://open.spotify.com/track/4oHQ8n9OKQ3599e8noCrDX" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/2t4RCWbICUqhPKVQeA7VPq" target="_blank" rel="noreferrer">
+                    <b>The First Time</b>
+                    <small>Damiano David</small>
+                  </a>
+                  <span class="dur">3:38</span>
+                  <a class="track-out" href="https://open.spotify.com/track/2t4RCWbICUqhPKVQeA7VPq" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/0q5e5KtUOhYQujmhLP0pKd" target="_blank" rel="noreferrer">
+                    <b>Dooron Dooron</b>
+                    <small>Paresh Pahuja,  Shiv Tandan,  Meghdeep Bose</small>
+                  </a>
+                  <span class="dur">3:36</span>
+                  <a class="track-out" href="https://open.spotify.com/track/0q5e5KtUOhYQujmhLP0pKd" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/4PpuZIMmeng6qPicveSI22" target="_blank" rel="noreferrer">
+                    <b>Beso</b>
+                    <small>Jósean Log</small>
+                  </a>
+                  <span class="dur">3:31</span>
+                  <a class="track-out" href="https://open.spotify.com/track/4PpuZIMmeng6qPicveSI22" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/1aEsTgCsv8nOjEgyEoRCpS" target="_blank" rel="noreferrer">
+                    <b>this is how you fall in love</b>
+                    <small>Jeremy Zucker,  Chelsea Cutler</small>
+                  </a>
+                  <span class="dur">2:55</span>
+                  <a class="track-out" href="https://open.spotify.com/track/1aEsTgCsv8nOjEgyEoRCpS" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ" target="_blank" rel="noreferrer">
+                    <b>Die With A Smile</b>
+                    <small>Lady Gaga,  Bruno Mars</small>
+                  </a>
+                  <span class="dur">4:12</span>
+                  <a class="track-out" href="https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/2dDHtDrDaxTB7QR6EoCSne" target="_blank" rel="noreferrer">
+                    <b>Saibo</b>
+                    <small>Sachin-Jigar,  Shreya Ghoshal,  Tochi Raina</small>
+                  </a>
+                  <span class="dur">3:15</span>
+                  <a class="track-out" href="https://open.spotify.com/track/2dDHtDrDaxTB7QR6EoCSne" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/7ggnnK9KC8ZKhahPdnY0c3" target="_blank" rel="noreferrer">
+                    <b>That Part</b>
+                    <small>Lauren Spencer Smith</small>
+                  </a>
+                  <span class="dur">2:54</span>
+                  <a class="track-out" href="https://open.spotify.com/track/7ggnnK9KC8ZKhahPdnY0c3" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/1YMLgvsQdE27r30q0fsLeV" target="_blank" rel="noreferrer">
+                    <b>Tera Fitoor</b>
+                    <small>Arijit Singh,  Himesh Reshammiya,  Kumaar</small>
+                  </a>
+                  <span class="dur">5:10</span>
+                  <a class="track-out" href="https://open.spotify.com/track/1YMLgvsQdE27r30q0fsLeV" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/0ZDIbqhCCa0i3j5WDZioEP" target="_blank" rel="noreferrer">
+                    <b>Khuda Bhi</b>
+                    <small>Tony Kakkar,  Mohit Chauhan,  Manoj Muntashir</small>
+                  </a>
+                  <span class="dur">5:00</span>
+                  <a class="track-out" href="https://open.spotify.com/track/0ZDIbqhCCa0i3j5WDZioEP" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/0LWvXKwhanlGMrTcWd5zTe" target="_blank" rel="noreferrer">
+                    <b>Dhoonde Akhiyaan - From \</b>
+                    <small>Yasser Desai,  Altamash Faridi,  Rashmi Virag</small>
+                  </a>
+                  <span class="dur">4:35</span>
+                  <a class="track-out" href="https://open.spotify.com/track/0LWvXKwhanlGMrTcWd5zTe" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/6fPALIGFkjmlHKuiiZLRl6" target="_blank" rel="noreferrer">
+                    <b>Foi assim</b>
+                    <small>Sotam,  Rob,  Pulim</small>
+                  </a>
+                  <span class="dur">2:27</span>
+                  <a class="track-out" href="https://open.spotify.com/track/6fPALIGFkjmlHKuiiZLRl6" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397" target="_blank" rel="noreferrer">
+                    <b>So Easy (To Fall In Love)</b>
+                    <small>Olivia Dean</small>
+                  </a>
+                  <span class="dur">2:49</span>
+                  <a class="track-out" href="https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/6alUOXeJ3T6vi8dkN8QSbi" target="_blank" rel="noreferrer">
+                    <b>Rishte Naate - From \</b>
+                    <small>Rahat Fateh Ali Khan,  Suzanne D'Mello</small>
+                  </a>
+                  <span class="dur">4:35</span>
+                  <a class="track-out" href="https://open.spotify.com/track/6alUOXeJ3T6vi8dkN8QSbi" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/0f9J5rMcMhCQiPGSJHvr7G" target="_blank" rel="noreferrer">
+                    <b>Ceritanya Jatuh Cinta</b>
+                    <small>Aku Jeje</small>
+                  </a>
+                  <span class="dur">3:07</span>
+                  <a class="track-out" href="https://open.spotify.com/track/0f9J5rMcMhCQiPGSJHvr7G" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/0GfWxo8gFJKgQ96tBrq3qo" target="_blank" rel="noreferrer">
+                    <b>Stuck</b>
+                    <small>LANY</small>
+                  </a>
+                  <span class="dur">3:04</span>
+                  <a class="track-out" href="https://open.spotify.com/track/0GfWxo8gFJKgQ96tBrq3qo" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/0irPA8LmsoQYkqE5I7v3aj" target="_blank" rel="noreferrer">
+                    <b>Terpukau</b>
+                    <small>Astrid</small>
+                  </a>
+                  <span class="dur">4:12</span>
+                  <a class="track-out" href="https://open.spotify.com/track/0irPA8LmsoQYkqE5I7v3aj" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/773PYkiPCYQOYIXeaROEyv" target="_blank" rel="noreferrer">
+                    <b>Una Canción de Amor para La Pulga</b>
+                    <small>Camilo</small>
+                  </a>
+                  <span class="dur">2:50</span>
+                  <a class="track-out" href="https://open.spotify.com/track/773PYkiPCYQOYIXeaROEyv" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+              <li>
+                <div class="track">
+                  <a href="https://open.spotify.com/track/2gXZp1zDDA5bnPsLwrSMRj" target="_blank" rel="noreferrer">
+                    <b>Kinna Sona</b>
+                    <small>Sunil Kamath,  Mithoon,  Amitabh Varma</small>
+                  </a>
+                  <span class="dur">5:04</span>
+                  <a class="track-out" href="https://open.spotify.com/track/2gXZp1zDDA5bnPsLwrSMRj" target="_blank" rel="noreferrer">Spotify</a>
+                </div>
+              </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="surprise" aria-labelledby="surprise-title">
+      <div class="section-inner gift-wrap" id="gift-wrap">
+        <h2 id="surprise-title" class="sr-only">One last thing</h2>
+        <button type="button" class="gift-btn" id="gift-btn">
+          <span class="gift" aria-hidden="true">
+            <span class="gift-lid"><span class="bow"></span><span class="lid-ribbon"></span></span>
+            <span class="gift-box"><span class="ribbon-v"></span><span class="ribbon-h"></span></span>
+          </span>
+          <span class="gift-label">One last thing, Claire...</span>
+        </button>
+        <article class="final-note" id="final-note" hidden>
+          <p>Thank you for being part of my life.</p>
+          <p>I'm sorry for the times I don't express things properly. I hope you know that I appreciate the little things, the effort, the conversations and the memories we're making.</p>
+          <p>We started our story on December 2nd.</p>
+          <p>And on December 16th, we get to make our first movie-date memory.</p>
+          <p>I have something waiting for you.</p>
+          <p>Until then, here's a little reminder:</p>
+          <p class="remember">You are appreciated, Claire.</p>
+          <p class="signature">With love,<br />Kevin ♡</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">Made for Claire, by Kevin.</footer>
+  <script>
+    const menuBtn = document.querySelector(".menu-toggle");
+    const menu = document.getElementById("site-menu");
+    menuBtn.addEventListener("click", () => {
+      const open = menu.hasAttribute("hidden");
+      menu.toggleAttribute("hidden", !open);
+      menuBtn.setAttribute("aria-expanded", String(open));
+      menuBtn.textContent = open ? "Close" : "Menu";
+    });
+    menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+      menu.setAttribute("hidden", "");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "Menu";
+    }));
+
+    const stationery = document.getElementById("stationery");
+    const letter = document.getElementById("kevin-letter");
+    const openBtn = document.getElementById("open-letter");
+    const cta = openBtn.querySelector(".envelope-cta");
+    function setLetter(open) {
+      stationery.classList.toggle("is-open", open);
+      letter.toggleAttribute("hidden", !open);
+      openBtn.setAttribute("aria-expanded", String(open));
+      cta.textContent = open ? "Fold the letter" : "Open the letter";
+    }
+    openBtn.addEventListener("click", () => setLetter(!stationery.classList.contains("is-open")));
+    document.getElementById("fold-letter").addEventListener("click", () => setLetter(false));
+
+    document.querySelectorAll(".note-card").forEach((card) => {
+      card.addEventListener("click", () => {
+        const on = card.getAttribute("aria-pressed") !== "true";
+        document.querySelectorAll(".note-card").forEach((other) => {
+          other.setAttribute("aria-pressed", "false");
+          other.querySelector(".hint").hidden = false;
+          other.querySelector(".note").hidden = true;
+        });
+        if (on) {
+          card.setAttribute("aria-pressed", "true");
+          card.querySelector(".hint").hidden = true;
+          card.querySelector(".note").hidden = false;
+        }
+      });
+    });
+
+    const notes = [
+      "Made by your hands, appreciated with all my heart.",
+      "It's the thought behind the flower that makes it special.",
+      "Some flowers don't need water to stay meaningful.",
+    ];
+    const flowerNote = document.getElementById("flower-note");
+    document.querySelectorAll(".flower-btn").forEach((btn, index) => {
+      btn.addEventListener("click", () => {
+        const on = btn.getAttribute("aria-pressed") === "true";
+        document.querySelectorAll(".flower-btn").forEach((other) => other.setAttribute("aria-pressed", "false"));
+        if (on) {
+          flowerNote.textContent = "Touch a flower.";
+        } else {
+          btn.setAttribute("aria-pressed", "true");
+          flowerNote.textContent = notes[index];
+        }
+      });
+    });
+
+    const target = new Date(2026, 11, 16);
+    const count = document.getElementById("count");
+    const arrived = document.getElementById("arrived");
+    function tick() {
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      if (today.getTime() >= target.getTime()) {
+        count.hidden = true;
+        arrived.hidden = false;
+        arrived.textContent = today.getTime() === target.getTime()
+          ? "Today is 16 December. Our first movie date."
+          : "16 December 2026. Our first movie date.";
+        return;
+      }
+      const diff = target.getTime() - now.getTime();
+      const pad = (n) => String(n).padStart(2, "0");
+      document.getElementById("cd-days").textContent = pad(Math.floor(diff / 86400000));
+      document.getElementById("cd-hours").textContent = pad(Math.floor((diff % 86400000) / 3600000));
+      document.getElementById("cd-mins").textContent = pad(Math.floor((diff % 3600000) / 60000));
+      document.getElementById("cd-secs").textContent = pad(Math.floor((diff % 60000) / 1000));
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    const giftBtn = document.getElementById("gift-btn");
+    const finalNote = document.getElementById("final-note");
+    giftBtn.addEventListener("click", () => {
+      giftBtn.hidden = true;
+      finalNote.hidden = false;
+      document.getElementById("gift-wrap").classList.add("is-open");
+    });
+  </script>
+</body>
+</html>
