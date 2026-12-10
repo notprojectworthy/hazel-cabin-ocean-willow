@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "For Claire, with love",
+      "hasCanvas": false,
+      "bodyTextLen": 4553,
+      "bodyTextHash": "7ccb7721ee46b4c53338ad99582db336d354bcdda947f73b94063133adc68a10",
+      "bodyTextPrefix": "Skip to our story For Claire Our story Letter You The date Flowe",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "For Claire, with love",
+      "hasCanvas": false,
+      "bodyTextLen": 4548,
+      "bodyTextHash": "501b0d89a6fd2bf2147698661f76251aa5a1de6e32165af34b9649e9c3f3fec1",
+      "bodyTextPrefix": "Skip to our story For Claire Menu A SMALL GIFT For Claire, with ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
